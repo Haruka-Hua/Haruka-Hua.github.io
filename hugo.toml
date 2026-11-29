@@ -23,3 +23,8 @@ theme = 'xmin'
   name = 'Technology'
   url = '/technology/'
   weight = 3
+
+[[menu.main]]
+  name = "Recipe"
+  url = "/recipe/"
+  weight = 4
